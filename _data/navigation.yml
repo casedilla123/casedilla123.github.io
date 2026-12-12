@@ -1,0 +1,7 @@
+main:
+  - title: "Manifesto"
+    url: /manifesto/
+  - title: "Design Sprints"
+    url: /sprints/
+  - title: "About"
+    url: /about/

@@ -1,0 +1,75 @@
+# Site settings — edit the values marked TODO
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"   # colors are overridden in assets/css/main.scss
+
+locale: "en-US"
+title: "Your Name"                 # TODO: your name
+title_separator: "|"
+subtitle: "HCI & Design Portfolio"
+name: "Your Name"                  # TODO: your name
+description: "A design portfolio and manifesto from CSC 363 (Human-Computer Interaction) at Davidson College."
+url: "https://casedilla123.github.io"
+baseurl: ""
+repository: "casedilla123/casedilla123.github.io"
+words_per_minute: 230              # Medium-style read time
+
+author:
+  name: "Your Name"                # TODO: your name
+  avatar: "/assets/images/avatar.svg"   # TODO: replace with a photo of you
+  bio: "Davidson College student designing technology around people."   # TODO
+  location: "Davidson, NC"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/casedilla123"
+    # - label: "LinkedIn"
+    #   icon: "fab fa-fw fa-linkedin"
+    #   url: "https://www.linkedin.com/in/TODO"
+    # - label: "Medium"
+    #   icon: "fab fa-fw fa-medium"
+    #   url: "https://medium.com/@TODO"
+
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/casedilla123"
+
+include:
+  - _pages
+
+collections:
+  sprints:
+    output: true
+    permalink: /:collection/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false
+  - scope:
+      path: ""
+      type: sprints
+    values:
+      layout: single
+      author_profile: false
+      read_time: true
+      share: false
+      toc: true
+      toc_sticky: true
+      toc_label: "On this page"
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

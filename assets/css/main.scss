@@ -1,0 +1,31 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+
+/* ---- Theme customizations: change these to restyle the site ---- */
+$sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+$serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+$global-font-family: $serif;       // Medium-like serif for reading
+$header-font-family: $sans-serif;  // clean sans headings and nav
+
+$primary-color: #c8553d;           // terracotta accent
+$link-color: #b0432c;
+$link-color-hover: #7d2e1e;
+$link-color-visited: #8f3a27;
+$text-color: #1f1f1f;
+$background-color: #fbf8f3;        // warm paper
+$masthead-link-color: #1f1f1f;
+$masthead-link-color-hover: #c8553d;
+$footer-background-color: #f1ebe2;
+
+@import "minimal-mistakes"; // main partials
+
+/* ---- Small overrides on top of the theme ---- */
+.masthead { background-color: $background-color; }
+.page__content p, .page__content li { font-size: 1.05em; line-height: 1.75; }
+.feature__item .archive__item-title { font-family: $sans-serif; }
+.page__hero--overlay .page__lead { max-width: 640px; }
