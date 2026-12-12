@@ -1,6 +1,6 @@
 ---
 layout: splash
-title: "Home"
+title: "Your Name"   # TODO: your name (shown big on the homepage)
 permalink: /
 header:
   overlay_color: "#2b2622"
