@@ -1,6 +1,6 @@
 ---
 layout: splash
-title: "Your Name"   # TODO: your name (shown big on the homepage)
+title: "Casey O'Keefe"
 permalink: /
 header:
   overlay_color: "#2b2622"
@@ -9,34 +9,34 @@ header:
       url: "/manifesto/"
 excerpt: "TODO: One sentence that states your design philosophy, i.e. the thesis of your manifesto."
 intro:
-  - excerpt: "Four design sprints from CSC 363: Human-Computer Interaction at Davidson College. Each one tackled a different modality, and each changed how I think about designing for people."
+  - excerpt: "Four design sprints from CSC 363: Human-Computer Interaction at Davidson College. They covered four modalities: multi-device interfaces, data visualization, virtual reality and web redesign. Each one changed how I think about designing for people."
 feature_row:
-  - image_path: /assets/images/sprint-1.svg
-    alt: "Design Sprint 1"
-    title: "Sprint 1: TODO Title"
-    excerpt: "**Modality:** TODO. Two-sentence summary of the problem and what your group built."
+  - image_path: https://miro.medium.com/v2/resize:fit:1400/1*kRh-5VBOAMyaMwXmEUxtnw.png
+    alt: "Carrburritos desktop home page redesign"
+    title: "Sprint 1: Rethinking Carrburritos"
+    excerpt: "**Multi-device.** One ordering experience redesigned for a laptop, a smartwatch and a large touchscreen, and how the right design changed on each."
     url: "/sprints/sprint-1/"
     btn_label: "Read more"
     btn_class: "btn--primary"
-  - image_path: /assets/images/sprint-2.svg
-    alt: "Design Sprint 2"
-    title: "Sprint 2: TODO Title"
-    excerpt: "**Modality:** TODO. Two-sentence summary of the problem and what your group built."
+  - image_path: https://miro.medium.com/v2/resize:fit:1400/1*0B0g1e47btaHAyAzo39t9Q.png
+    alt: "Interactive globe of tech layoffs"
+    title: "Sprint 2: Visualizing Tech Layoffs"
+    excerpt: "**Data visualization.** An analytical dashboard and a persuasive 3D globe showing five years of tech layoffs around the world."
     url: "/sprints/sprint-2/"
     btn_label: "Read more"
     btn_class: "btn--primary"
 feature_row2:
   - image_path: /assets/images/sprint-3.svg
-    alt: "Design Sprint 3"
-    title: "Sprint 3: TODO Title"
-    excerpt: "**Modality:** TODO. Two-sentence summary of the problem and what your group built."
+    alt: "Podium VR public speaking simulator"
+    title: "Sprint 3: Podium"
+    excerpt: "**Virtual reality.** A public-speaking simulator where the audience reacts to your eye contact and voice, and you get a report at the end."
     url: "/sprints/sprint-3/"
     btn_label: "Read more"
     btn_class: "btn--primary"
-  - image_path: /assets/images/sprint-4.svg
-    alt: "Design Sprint 4"
-    title: "Sprint 4: TODO Title"
-    excerpt: "**Modality:** TODO. Two-sentence summary of the problem and what your group built."
+  - image_path: /assets/images/sprint-4/andys-home-sketches.jpg
+    alt: "Sketches for the Andy's Frozen Custard home page"
+    title: "Sprint 4: Re-Design and Extend"
+    excerpt: "**Web redesign.** Two ice cream shops in the same market but with different customers: a late-night custard chain and a family parlor with a toy train."
     url: "/sprints/sprint-4/"
     btn_label: "Read more"
     btn_class: "btn--primary"

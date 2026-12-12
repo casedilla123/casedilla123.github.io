@@ -3,10 +3,10 @@ remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "default"   # colors are overridden in assets/css/main.scss
 
 locale: "en-US"
-title: "Your Name"                 # TODO: your name
+title: "Casey O'Keefe"
 title_separator: "|"
 subtitle: "HCI & Design Portfolio"
-name: "Your Name"                  # TODO: your name
+name: "Casey O'Keefe"
 description: "A design portfolio and manifesto from CSC 363 (Human-Computer Interaction) at Davidson College."
 url: "https://casedilla123.github.io"
 baseurl: ""
@@ -14,7 +14,7 @@ repository: "casedilla123/casedilla123.github.io"
 words_per_minute: 230              # Medium-style read time
 
 author:
-  name: "Your Name"                # TODO: your name
+  name: "Casey O'Keefe"
   avatar: "/assets/images/avatar.svg"   # TODO: replace with a photo of you
   bio: "Davidson College student designing technology around people."   # TODO
   location: "Davidson, NC"

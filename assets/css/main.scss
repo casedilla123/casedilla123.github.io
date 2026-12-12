@@ -29,3 +29,12 @@ $footer-background-color: #f1ebe2;
 .page__content p, .page__content li { font-size: 1.05em; line-height: 1.75; }
 .feature__item .archive__item-title { font-family: $sans-serif; }
 .page__hero--overlay .page__lead { max-width: 640px; }
+
+/* Crop card images to one shape so mixed portrait/landscape images line up */
+.feature__item .archive__item-teaser img,
+.grid__item .archive__item-teaser img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
