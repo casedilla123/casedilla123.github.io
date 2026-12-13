@@ -6,7 +6,7 @@ header:
   teaser: /assets/images/sprint-4/cc-figma-home.jpg
 ---
 
-**Modality:** Website redesign &nbsp;·&nbsp; **Clients:** Andy's Frozen Custard and Carolina Cones (Cornelius, NC) &nbsp;·&nbsp; **My role:** Sketched nine Andy's page designs (Home, Menu, About), interviewed two people about them, and proposed directions for the Figma prototypes
+**Modality:** Website redesign &nbsp;·&nbsp; **Clients:** Andy's Frozen Custard and Carolina Cones (Cornelius, NC)
 
 **In short:** We redesigned the websites of two frozen-dessert shops a few minutes from Davidson that compete in the same market but serve very different customers: Andy's, a late-night custard chain built on speed and convenience, and Carolina Cones, a 40-year-old family parlor with 45 flavors, a toy train and a playground. We built moodboards and personas, sketched three versions of each site's Home, Menu and About pages, tested them with classmates, and turned the feedback into two Figma prototypes with very different visual identities.
 

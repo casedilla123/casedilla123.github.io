@@ -6,7 +6,7 @@ header:
   teaser: https://miro.medium.com/v2/resize:fit:1400/1*kRh-5VBOAMyaMwXmEUxtnw.png
 ---
 
-**Modality:** Multi-device (desktop, smartwatch, large multi-touch display) &nbsp;·&nbsp; **Tools:** Paper prototyping, Figma &nbsp;·&nbsp; **My role:** Sketching, prototyping, and running and recording classmate feedback sessions (desktop home page, smartwatch home page)
+**Modality:** Multi-device (desktop, smartwatch, large multi-touch display) &nbsp;·&nbsp; **Tools:** Paper prototyping, Figma
 
 **In short:** We redesigned the Carrburritos homepage and ordering flow for Davidson students, then designed it again for a smartwatch and a large touchscreen. Thirty sketches, paper prototypes and classmate testing showed that the same task needs a different design on every device.
 
