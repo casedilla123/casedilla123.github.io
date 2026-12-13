@@ -31,9 +31,5 @@ We started by studying each business's brand and building a moodboard for each o
   <figcaption>A teammate's Carolina Cones home page sketch. The train-track header carries the shop's personality onto the web.</figcaption>
 </figure>
 
-TODO: Add the moodboards and final Figma screens for both sites.
-
-## Full write-up
-
 <!-- TODO: if your group published Sprint 4 on Medium, uncomment the button below and paste the link. Otherwise this summary is the published version. -->
 <!-- [Read the full Sprint 4 post on Medium →](TODO){: .btn .btn--primary} -->

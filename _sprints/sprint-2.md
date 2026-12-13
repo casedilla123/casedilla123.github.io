@@ -8,7 +8,7 @@ header:
 
 ![Final persuasive visualization: an interactive 3D globe](https://miro.medium.com/v2/resize:fit:1400/1*0B0g1e47btaHAyAzo39t9Q.png)
 
-**Modality:** Data visualization (analytical + persuasive) &nbsp;·&nbsp; **Method:** Five Design Sheets &nbsp;·&nbsp; **My role:** TODO
+**Modality:** Data visualization (analytical + persuasive) &nbsp;·&nbsp; **Method:** Five Design Sheets
 
 ## Summary
 

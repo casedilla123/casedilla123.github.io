@@ -15,8 +15,7 @@ words_per_minute: 230              # Medium-style read time
 
 author:
   name: "Casey O'Keefe"
-  avatar: "/assets/images/avatar.svg"   # TODO: replace with a photo of you
-  bio: "Davidson College student designing technology around people."   # TODO
+  bio: "Sophomore at Davidson College studying Economics and Computer Science."
   location: "Davidson, NC"
   links:
     - label: "GitHub"
