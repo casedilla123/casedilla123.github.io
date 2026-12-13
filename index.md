@@ -33,7 +33,7 @@ feature_row2:
     url: "/sprints/sprint-3/"
     btn_label: "Read more"
     btn_class: "btn--primary"
-  - image_path: /assets/images/sprint-4/andys-home-sketches.jpg
+  - image_path: /assets/images/sprint-4/cc-figma-home.jpg
     alt: "Sketches for the Andy's Frozen Custard home page"
     title: "Sprint 4: Re-Design and Extend"
     excerpt: "**Web redesign.** Two ice cream shops in the same market but with different customers: a late-night custard chain and a family parlor with a toy train."
