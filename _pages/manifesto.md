@@ -47,10 +47,10 @@ TODO
 
 TODO
 
-<!-- TODO: a screenshot of the dark Podium auditorium would be the perfect image for the "creepy" story (Sprint 3) -->
-<figure>
+<figure class="half">
+  <img src="https://miro.medium.com/v2/resize:fit:1400/1*1rnaIvuik2Mte459B2kj1Q.png" alt="The Podium auditorium in VR">
   <img src="https://miro.medium.com/v2/resize:fit:1160/1*VvKx_tmPStRN7XmgwPoLGA.png" alt="Classmate feedback notes recorded by Casey">
-  <figcaption>Feedback I recorded during Carrburritos paper-prototype testing (<a href="/sprints/sprint-1/">Sprint 1</a>).</figcaption>
+  <figcaption>Left: the Podium room a tester called "creepy" (<a href="/sprints/sprint-3/">Sprint 3</a>). Right: feedback I recorded during Carrburritos paper-prototype testing (<a href="/sprints/sprint-1/">Sprint 1</a>).</figcaption>
 </figure>
 
 ## 4. Every element has to earn its place
@@ -69,7 +69,12 @@ TODO
 
 <figure>
   <img src="https://miro.medium.com/v2/resize:fit:1400/1*0B0g1e47btaHAyAzo39t9Q.png" alt="Interactive tech layoffs globe">
-  <figcaption>The layoffs globe responds to every rotation, slider move and click (<a href="/sprints/sprint-2/">Sprint 2</a>). <!-- TODO: add a Podium screenshot of the audience reacting (Sprint 3) --></figcaption>
+  <figcaption>The layoffs globe responds to every rotation, slider move and click (<a href="/sprints/sprint-2/">Sprint 2</a>).</figcaption>
+</figure>
+
+<figure>
+  <img src="https://miro.medium.com/v2/resize:fit:1400/1*eKMEJDZF7VtO_aQsMgEaug.png" alt="Podium audience changing color in response to the speaker">
+  <figcaption>Podium's audience changes color as you make or break eye contact (<a href="/sprints/sprint-3/">Sprint 3</a>).</figcaption>
 </figure>
 
 ## Conclusion

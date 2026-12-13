@@ -26,7 +26,7 @@ feature_row:
     btn_label: "Read more"
     btn_class: "btn--primary"
 feature_row2:
-  - image_path: /assets/images/sprint-3.svg
+  - image_path: https://miro.medium.com/v2/resize:fit:1400/1*1rnaIvuik2Mte459B2kj1Q.png
     alt: "Podium VR public speaking simulator"
     title: "Sprint 3: Podium"
     excerpt: "**Virtual reality.** A public-speaking simulator where the audience reacts to your eye contact and voice, and you get a report at the end."
