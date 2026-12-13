@@ -36,7 +36,7 @@ This became particularly apparent during our [second design sprint](/sprints/spr
   <figcaption>Demo of Our Visualisations (<a href="/sprints/sprint-2/">Sprint 2</a>)</figcaption>
 </figure>
 
-I believe that the design process should be guided by both an understanding of user needs and a clearly defined goal. While this goal will often emerge naturally from the identification of a user problem, this need not always be the case. The two should inform one another throughout the design process, allowing us to evaluate our decisions based on both how well they address user needs and how effectively they accomplish what we set out to do.
+I believe that the design process should be guided by both an understanding of user needs and a clearly defined goal. As Amy Ko notes in [*How to Define Problems*](https://faculty.washington.edu/ajko/books/design-methods/problems), "different designs may serve different goals," so understanding which goal we are designing for is critical. While this goal will often emerge naturally from the identification of a user problem, this need not always be the case. The two should inform one another throughout the design process, allowing us to evaluate our decisions based on both how well they address user needs and how effectively they accomplish what we set out to do.
 
 ## 02. Design for Context, Not Just the User
 
@@ -87,7 +87,7 @@ Regardless of how intentional we are in establishing our priorities and making d
   <figcaption>Initial Sketches vs. Final Design for Andy's Frozen Custard (<a href="/sprints/sprint-4/">Sprint 4</a>)</figcaption>
 </figure>
 
-Having a well-articulated justification for a design decision does not necessarily make it a good one. I believe that as designers, we should be just as intentional in seeking evidence that challenges our decisions as we are in making them in the first place. The purpose of soliciting feedback should not be to validate our designs, but rather to uncover shortcomings in our own thinking.
+Having a well-articulated justification for a design decision does not necessarily make it a good one. I believe that as designers, we should be just as intentional in seeking evidence that challenges our decisions as we are in making them in the first place. The purpose of soliciting feedback should not be to validate our designs, but rather to uncover shortcomings in our own thinking. Karen Cheng makes a similar case in [*A Guide to Giving and Receiving Feedback*](https://www.aiga.org/resources/how-to-survive-a-critique-a-guide-to-giving-and-receiving-feedback), encouraging designers to listen without getting defensive and to ask directly what the least successful part of their design is.
 
 ## 05. Recognize Your Influence
 
@@ -99,10 +99,18 @@ In critically evaluating our design decisions, I believe it is equally important
 
 Thinking back to our second design sprint, I found it particularly interesting that we could present the exact same data in two ways and potentially leave users with very different impressions of what that data conveyed. Similarly, in our first design sprint, we made intentional decisions about what information to present and how prominently to present it in an effort to encourage users to place an order. In both cases, we were doing more than simply accommodating the needs of users; we were actively shaping their experiences and decisions.
 
-I believe that this ability to influence people carries with it a degree of responsibility. As designers, we should not only critically evaluate how effectively our designs accomplish their intended goals, but also whether those goals and the means by which we accomplish them are ones we can stand behind.
+I believe that this ability to influence people carries with it a degree of responsibility. As designers, we should not only critically evaluate how effectively our designs accomplish their intended goals, but also whether those goals and the means by which we accomplish them are ones we can stand behind. In [*Disrupting the Gospel of Tech Solutionism*](https://ssir.org/articles/entry/disrupting_the_gospel_of_tech_solutionism_to_build_tech_justice), Greta Byrum and Ruha Benjamin warn that technology "working just fine for some of us" can still harm or exclude others, and that this deserves our attention "even when the stakes seem trivial."
 
 This is also where my defense of the Magic Mouse falls short. I argued that the placement of its charging port makes sense if Apple's goal was a mouse used exclusively wirelessly, and I still think that's true. What I never asked was whether that goal was worth the inconvenience it puts on users. Judging a design only by how well it achieves its goal leaves out the question of whether that goal deserved to be achieved at all. Answering that question is the designer's responsibility.
 
 ## 06. Looking Forward
 
 What I ultimately took away from this course was not just an understanding of the design process, but a fundamentally different understanding of what it means to design something. While the formal design process provides a valuable framework, it cannot substitute for the judgment of the designer. I have come to see design as an inherently intentional act, one in which we exercise considerable influence over how people experience the world around them. Moving forward, whether I am working within the traditional realm of design or otherwise, I hope to be as thoughtful about what I am trying to accomplish and why as I am about how I go about accomplishing it.
+
+---
+
+### Course readings referenced
+
+- Amy J. Ko, [“How to Define Problems”](https://faculty.washington.edu/ajko/books/design-methods/problems), *Design Methods*, Chapter 4.
+- Karen Cheng, [“How to Survive a Critique: A Guide to Giving and Receiving Feedback”](https://www.aiga.org/resources/how-to-survive-a-critique-a-guide-to-giving-and-receiving-feedback), AIGA.
+- Greta Byrum & Ruha Benjamin, [“Disrupting the Gospel of Tech Solutionism to Build Tech Justice”](https://ssir.org/articles/entry/disrupting_the_gospel_of_tech_solutionism_to_build_tech_justice), *Stanford Social Innovation Review*, 2022.
