@@ -7,7 +7,7 @@ header:
   actions:
     - label: "Read my Design Manifesto"
       url: "/manifesto/"
-excerpt: "TODO: One sentence that states your design philosophy, i.e. the thesis of your manifesto."
+excerpt: "Good design is not simply a matter of identifying and satisfying user needs, but rather of intentionally shaping the relationship between people and technology to accomplish a meaningful goal."
 intro:
   - excerpt: "Four design sprints from CSC 363: Human-Computer Interaction at Davidson College. They covered four modalities: multi-device interfaces, data visualization, virtual reality and web redesign. Each one changed how I think about designing for people."
 feature_row:
