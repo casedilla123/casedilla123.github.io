@@ -99,6 +99,12 @@ In critically evaluating our design decisions, I believe it is equally important
 
 Thinking back to our second design sprint, I found it particularly interesting that we could present the exact same data in two ways and potentially leave users with very different impressions of what that data conveyed. Similarly, in our first design sprint, we made intentional decisions about what information to present and how prominently to present it in an effort to encourage users to place an order. In both cases, we were doing more than simply accommodating the needs of users; we were actively shaping their experiences and decisions.
 
+<figure class="half">
+  <img src="https://miro.medium.com/v2/resize:fit:1400/1*OYNpOaYQfzwwdBKQZ7_A0Q.png" alt="Analytical dashboard: a packed bubble chart of tech layoffs by country">
+  <img src="https://miro.medium.com/v2/resize:fit:1400/1*0B0g1e47btaHAyAzo39t9Q.png" alt="Persuasive visualization: an interactive 3D globe of tech layoffs">
+  <figcaption>Analytical vs. Persuasive Visualizations of the Same Data (<a href="/sprints/sprint-2/">Sprint 2</a>)</figcaption>
+</figure>
+
 I believe that this ability to influence people carries with it a degree of responsibility. As designers, we should not only critically evaluate how effectively our designs accomplish their intended goals, but also whether those goals and the means by which we accomplish them are ones we can stand behind. In [*Disrupting the Gospel of Tech Solutionism*](https://ssir.org/articles/entry/disrupting_the_gospel_of_tech_solutionism_to_build_tech_justice), Greta Byrum and Ruha Benjamin warn that technology "working just fine for some of us" can still harm or exclude others, and that this deserves our attention "even when the stakes seem trivial."
 
 This is also where my defense of the Magic Mouse falls short. I argued that the placement of its charging port makes sense if Apple's goal was a mouse used exclusively wirelessly, and I still think that's true. What I never asked was whether that goal was worth the inconvenience it puts on users. Judging a design only by how well it achieves its goal leaves out the question of whether that goal deserved to be achieved at all. Answering that question is the designer's responsibility.
