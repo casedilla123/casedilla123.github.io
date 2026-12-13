@@ -1,6 +1,7 @@
 ---
 title: "About Me"
 permalink: /about/
+classes: about-page
 ---
 
 **Casey O'Keefe**

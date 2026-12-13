@@ -38,3 +38,10 @@ $footer-background-color: #f1ebe2;
   object-fit: cover;
   object-position: top;
 }
+
+/* About page has no sidebar or image: start content at the left edge, under the site name */
+.about-page .page {
+  float: none;
+  width: 100%;
+  padding-right: 0;
+}
