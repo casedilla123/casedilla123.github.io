@@ -2,14 +2,8 @@
 layout: splash
 title: "Casey O'Keefe"
 permalink: /
-header:
-  overlay_color: "#2b2622"
-  actions:
-    - label: "Read my Design Manifesto"
-      url: "/manifesto/"
-excerpt: "Good design is not simply a matter of identifying and satisfying user needs, but rather of intentionally shaping the relationship between people and technology to accomplish a meaningful goal."
 intro:
-  - excerpt: "Four design sprints from CSC 363: Human-Computer Interaction at Davidson College. They covered four modalities: multi-device interfaces, data visualization, virtual reality and web redesign. Each one changed how I think about designing for people."
+  - excerpt: "My [Design Manifesto](/manifesto/) and four design sprints from CSC 363: Human-Computer Interaction at Davidson College."
 feature_row:
   - image_path: https://miro.medium.com/v2/resize:fit:1400/1*kRh-5VBOAMyaMwXmEUxtnw.png
     alt: "Carrburritos desktop home page redesign"
@@ -34,7 +28,7 @@ feature_row2:
     btn_label: "Read more"
     btn_class: "btn--primary"
   - image_path: /assets/images/sprint-4/cc-figma-home.jpg
-    alt: "Sketches for the Andy's Frozen Custard home page"
+    alt: "Final Carolina Cones home page design"
     title: "Sprint 4: Re-Design and Extend"
     excerpt: "**Web redesign.** Two ice cream shops in the same market but with different customers: a late-night custard chain and a family parlor with a toy train."
     url: "/sprints/sprint-4/"
