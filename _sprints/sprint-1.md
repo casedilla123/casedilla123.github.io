@@ -6,8 +6,6 @@ header:
   teaser: https://miro.medium.com/v2/resize:fit:1400/1*kRh-5VBOAMyaMwXmEUxtnw.png
 ---
 
-**Modality:** Multi-device (desktop, smartwatch, large multi-touch display) &nbsp;·&nbsp; **Tools:** Paper prototyping, Figma
-
 **In short:** We redesigned the Carrburritos homepage and ordering flow for Davidson students, then designed it again for a smartwatch and a large touchscreen. Thirty sketches, paper prototypes and classmate testing showed that the same task needs a different design on every device.
 
 [Original post on Medium →](https://medium.com/@abkamran_80399/design-dimensions-rethinking-carrburritos-6337784a3d51){: .btn .btn--inverse}

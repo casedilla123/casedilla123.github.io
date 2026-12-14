@@ -6,8 +6,6 @@ header:
   teaser: https://miro.medium.com/v2/resize:fit:1400/1*0B0g1e47btaHAyAzo39t9Q.png
 ---
 
-**Modality:** Data visualization (analytical + persuasive) &nbsp;·&nbsp; **Method:** Five Design Sheets
-
 **In short:** Many of our classmates are about to enter the tech job market, so we visualized five years of global tech layoffs in two ways. An analytical dashboard lets viewers explore the data on their own, and a persuasive 3D globe argues that layoffs are a worldwide problem and not just a few company headlines.
 
 [Try the globe →](https://datavis-sprint.netlify.app/){: .btn .btn--primary}

@@ -6,8 +6,6 @@ header:
   teaser: https://miro.medium.com/v2/resize:fit:1400/1*1rnaIvuik2Mte459B2kj1Q.png
 ---
 
-**Modality:** Virtual reality (Three.js on an iPhone + Google Cardboard) &nbsp;·&nbsp; **Read time of full post:** 8 min
-
 **In short:** Practicing alone or in front of roommates doesn't feel like presenting to a real audience. **Podium** is a VR simulation where you give a talk in a room you choose, from a three-person interview panel up to a 65-seat auditorium. The audience reacts live to your eye contact and speaking volume, and you get a data report at the end.
 
 [Try Podium →](https://casedilla123.github.io/podium/){: .btn .btn--primary}
