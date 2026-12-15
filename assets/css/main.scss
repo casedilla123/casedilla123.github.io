@@ -45,3 +45,6 @@ $footer-background-color: #f1ebe2;
   width: 100%;
   padding-right: 0;
 }
+
+/* Videos inside a <figure> (flex) collapse to 0 width without this */
+figure .responsive-video-container { width: 100%; }
